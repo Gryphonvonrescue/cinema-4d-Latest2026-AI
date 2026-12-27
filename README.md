@@ -1,6 +1,6 @@
 # Cinema 4D 2027.1 · 2026
 
-<img src="https://static.filehorse.com/screenshots-mac/photo-and-design/cinema-4d-screenshot-01.jpg" width="60%" />
+<img src="https://support.maxon.net/hc/article_attachments/4406392522770" width="60%" />
 
 **Cinema 4D** is a professional 3D modeling, animation, simulation and rendering application developed by Maxon. It provides a comprehensive creative environment for designing 3D objects, creating motion graphics, producing visual effects and rendering photorealistic scenes.
 
